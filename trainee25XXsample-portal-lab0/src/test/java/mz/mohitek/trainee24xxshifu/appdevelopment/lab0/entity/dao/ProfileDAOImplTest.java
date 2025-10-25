@@ -9,48 +9,29 @@ import org.junit.Test;
 
 import mz.mohitek.trainee24xxshifu.appdevelopment.lab0.entity.dao.ProfileDAOImpl;
 
-/**
- * 
- * @author shifu
- *
- */
 public class ProfileDAOImplTest {
 
-	private Connection connection;
+    private Connection connection;
         
-	@Before
-	public void setUp() throws Exception {
- 
+    @Before
+    public void setUp() throws Exception {
         Class.forName("com.mysql.cj.jdbc.Driver");
+        this.connection = DriverManager.getConnection(
+            "jdbc:mysql://127.0.0.1:3306/trainee25xxnelinhonorbai_db_v", 
+            "trainee25xxnelinhonorbai", 
+            "da"
+        );
+    } 
         
-        //redir --laddr=192.168.122.1 --lport=3305 --caddr=172.18.0.1 --cport=3305
-        //redir --laddr=192.168.122.1 --lport=3305 --caddr=10.10.11.1 --cport=3305
-        //https://askubuntu.com/questions/104400/how-to-put-all-traffic-and-on-one-interface-and-some-traffic-on-another-interfac
-        //http://www.linuxhorizon.ro/iproute2.html
-        
-            this.connection =  DriverManager.getConnection("jdbc:mysql://127.0.0.1:3306/traineexx25_db_amarildoabudo_grupo_iii", 
-        		"trainee25xxamarildoabudo", 
-        		"da");
-	} 
-        
-        
-	@Test
-        public void testReadProfileByCode() throws ClassNotFoundException, SQLException{
-            
-            //
-            
-            new ProfileDAOImpl()
-                    .readProfileEntity("trainee");
-            
-                 
-        }
-        
-        @After
-        public void onClose() throws SQLException{
-        
-            //
+    @Test
+    public void testReadProfileByCode() throws ClassNotFoundException, SQLException {
+        new ProfileDAOImpl().readProfileEntity("ADMIN"); // ← CORRIGIDO: Use "ADMIN" que existe
+    }
+    
+    @After
+    public void onClose() throws SQLException {
+        if (this.connection != null && !this.connection.isClosed()) {
             this.connection.close();
-        
         }
-
+    }
 }

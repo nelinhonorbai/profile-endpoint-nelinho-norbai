@@ -16,12 +16,15 @@ public class ProfileEntity extends Entity<String> implements Serializable{
     private Long id;
     private String description;
     private String code;
+    
+    
+    
 
     public ProfileEntity(final String code, final boolean active) {
         super(code, active);
     }
 
-    
+   
     //paradgima de encapsulamento
     public String getDescription() {
         return description;
@@ -40,27 +43,10 @@ public class ProfileEntity extends Entity<String> implements Serializable{
     public Long getId() {
         return id;
     }
-    
-    
+
+    public void setCode(String code) {
+        this.code = code;
+    }
 
     
-  
-
-    
-    
-
-    
-    
-    
-    
-
-
-    
-    
-    
-    
-    
-    
-    
-   
 }

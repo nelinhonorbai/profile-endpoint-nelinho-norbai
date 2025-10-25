@@ -4,9 +4,9 @@
     <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
     <class>mz.mohitek.trainee24xxshifu.appdevelopment.lab0.entity.jsr317.UserAuthentication</class>
     <properties>
-      <property name="javax.persistence.jdbc.url" value="jdbc:mysql://172.19.0.1:3305/training24XXsoftwaredevelopment_db_grupo_x?zeroDateTimeBehavior=convertToNull"/>
-      <property name="javax.persistence.jdbc.user" value="trainee24xxshifu"/>
-      <property name="javax.persistence.jdbc.driver" value="com.mysql.jdbc.Driver"/>
+      <property name="javax.persistence.jdbc.url" value="jdbc:mysql://127.0.0.1:3306/trainee25xxnelinhonorbai_db_v?zeroDateTimeBehavior=convertToNull"/>
+      <property name="javax.persistence.jdbc.user" value="trainee25xxnelinhonorbai"/>
+      <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
       <property name="javax.persistence.jdbc.password" value="da"/>
     </properties>
   </persistence-unit>

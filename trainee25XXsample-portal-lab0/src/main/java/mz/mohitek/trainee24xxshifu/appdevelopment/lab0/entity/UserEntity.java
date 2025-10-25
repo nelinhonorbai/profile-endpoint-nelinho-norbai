@@ -72,12 +72,6 @@ public class UserEntity  extends Entity<Long> implements Serializable {
     if (profileEntity != null) {
         this.profiles.add(profileEntity);
     }
-}
-
-    
-
-   
-    
-    
+}  
     
 }
